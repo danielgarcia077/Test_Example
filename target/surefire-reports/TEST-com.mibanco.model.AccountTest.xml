@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.mibanco.model.AccountTest" time="0.071" tests="4" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\daniel.garcia07\Documents\banco-app\target\test-classes;C:\Users\daniel.garcia07\Documents\banco-app\target\classes;C:\Users\daniel.garcia07\.m2\repository\org\projectlombok\lombok\1.18.30\lombok-1.18.30.jar;C:\Users\daniel.garcia07\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\daniel.garcia07\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\daniel.garcia07\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\daniel.garcia07\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\daniel.garcia07\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\daniel.garcia07\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="America/Bogota"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CO"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\daniel.garcia07\AppData\Local\Temp\surefire6262008005568685593\surefirebooter-20260319173454633_3.jar C:\Users\daniel.garcia07\AppData\Local\Temp\surefire6262008005568685593 2026-03-19T17-34-53_000-jvmRun1 surefire-20260319173454633_1tmp surefire_0-20260319173454633_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\daniel.garcia07\Documents\banco-app\target\test-classes;C:\Users\daniel.garcia07\Documents\banco-app\target\classes;C:\Users\daniel.garcia07\.m2\repository\org\projectlombok\lombok\1.18.30\lombok-1.18.30.jar;C:\Users\daniel.garcia07\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\daniel.garcia07\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\daniel.garcia07\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\daniel.garcia07\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\daniel.garcia07\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\daniel.garcia07\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\daniel.garcia07"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\daniel.garcia07\Documents\banco-app"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\daniel.garcia07\AppData\Local\Temp\surefire6262008005568685593\surefirebooter-20260319173454633_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+7-LTS"/>
+    <property name="user.name" value="daniel.garcia07"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.10+7"/>
+    <property name="localRepository" value="C:\Users\daniel.garcia07\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\DANIEL~1.GAR\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="C:\Users\daniel.garcia07\Documents\banco-app"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\windows\Sun\Java\bin;C:\windows\system32;C:\windows;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\WindowsPowerShell\Scripts;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\maven\apache-maven-3.9.14\bin;C:\Users\daniel.garcia07\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\daniel.garcia07\AppData\Local\Programs\Python\Python314\;C:\Users\daniel.garcia07\AppData\Local\Programs\Python\Launcher\;C:\Users\daniel.garcia07\AppData\Local\Microsoft\WindowsApps;C:\Users\daniel.garcia07\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\daniel.garcia07\AppData\Roaming\npm;C:\Users\daniel.garcia07\AppData\Local\Programs\Podman\;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.10+7-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testDeposit" classname="com.mibanco.model.AccountTest" time="0.038">
+    <system-out><![CDATA[Depósito exitoso. Nuevo saldo de pepe: $100.0
+]]></system-out>
+  </testcase>
+  <testcase name="testWithdrawWithSufficientFunds" classname="com.mibanco.model.AccountTest" time="0.002">
+    <system-out><![CDATA[Depósito exitoso. Nuevo saldo de ana: $200.0
+Retiro exitoso. Nuevo saldo de ana: $150.0
+]]></system-out>
+  </testcase>
+  <testcase name="testWithdrawWithInsufficientFunds" classname="com.mibanco.model.AccountTest" time="0.004">
+    <system-out><![CDATA[Depósito exitoso. Nuevo saldo de juan: $50.0
+Retiro fallido para juan: Fondos insuficientes o cantidad inválida.
+]]></system-out>
+  </testcase>
+  <testcase name="testTransfer" classname="com.mibanco.model.AccountTest" time="0.002">
+    <system-out><![CDATA[Depósito exitoso. Nuevo saldo de origen: $300.0
+Transferencia exitosa de $100.0 a la cuenta destino.
+Tu nuevo saldo es: $200.0
+]]></system-out>
+  </testcase>
+</testsuite>
